@@ -1,0 +1,163 @@
+ahir_menuler:
+
+  standart-menu:  # bu menü özel olarak ayarlanmamış ahırlar için kullanılcaktır.
+    size: 27 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    fill-items: 
+      material: GRAY_STAINED_GLASS_PANEL
+      slots: 0,1,2,3,4,5,6,7,8,9,13,17,18,19,20,21,22,23,24,25,26
+    menu-adi: "      &6%ahir-panel-item% Paneli"
+        1:
+          material: %ahir-panel-item% #ahirlar.yml de ayarlanmıştı bu kısım.
+#          model: 1807 #custommodeldata desteği tabi istenirse.
+          quantity: 1
+          name: "&9&lAhır Paneli"
+          lore:
+            - "&7Ahırdaki hayvanlarını görebilirsin"
+            - "&7Hayvanları alıp başka hayvanlarda koyabilirsin."
+            - ""
+            - "&7Ahırdaki Hayvanlar: &e%ahir_hayvan_sayisi%&7/%ahir_maxs_hayvan_sayisi%"
+            - "&7Ahır panelini açmak için &esol-tıkla"
+          type: "ahir"
+          slot: 10
+        2:
+          material: RED_BED
+          quantity: 1
+          name: "&9&lÇifleştirme Paneli"
+          lore:
+            - "&7Hayvanları buradaki menüye yerleştirerek çifleştirebilirsin"
+            - "&7Hayvanları envanterine aldığından emin ol."
+            - ""
+            - "&7Çifleştirme panelini açmak için &esol-tıkla"
+          type: "ciflestirme"
+          slot: 11
+        3:
+          material: STONECUTTER
+          quantity: 1
+          name: "&9&lHayvan Kesim"
+          lore:
+            - "&7Hayvanları keseceğin menü"
+            - "&7Kasabımız senin için itinayla kesecektir."
+            - ""
+            - "&7Kesim panelini açmak için &esol-tıkla"
+          type: "kesim"
+          slot: 12
+        4:
+          material: WHEAT
+          quantity: 1
+          name: "&9&lYem Deposu"
+          lore:
+            - "&7Buradan hayvanlarına yem koyabilirsin"
+            - "&7Stoğunu bolca doldur."
+            - "&7Yem Stok: &f%ahir_yem_stok%&7/&f%ahir_yem_max_stok"
+            - ""
+            - "&7Yem Deposu panelini açmak için &esol-tıkla"
+          type: "ahiryemlik"
+          slot: 14
+        5:
+          material: BARREL
+          quantity: 1
+          name: "&9&lAhır Depo"
+          lore:
+            - "&7Burada ahırda üretilen ürünler bulunur"
+            - "&7Üretilen ürünleri alıp kullanabilirsin."
+            - "&7Dilersen de satabilirsin."
+            - "&7Ahır Stok: &f%ahir_depo_stok%&7/&f%ahir_depo_max_stok"
+            - ""
+            - "&7Ahır Deposu panelini açmak için &esol-tıkla"
+          type: "ahirdepo"
+          slot: 15
+        6: #buradaki item ahırlar.yml de ayarlanmış olan ahir-panel-item kullanacak.
+          material: ENDER_PEARL
+          quantity: 1
+          name: "&9&lAhır Taşıma"
+          lore:
+            - "&7Ahır eşyası envanterine gelecektir."
+            - "&7dilediğin yere yerleştirebilirsin."
+            - ""
+            - "&7Ahırını taşımak için &esol-tıkla"
+          type: "tasima"
+          slot: 16
+
+
+  menu1:
+    ahir: inek_ahir #ahirlar.yml de ayarlanmış ahırın adı buradaki özelleştirme ve detaylar sadece bu ahır için olucak. başka ahırlar içinde bu şekilde alt satırlara menu2 die yapılabilir ancak yapılamz ise yukardaki standart-menu kullanılır.
+    size: 27 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    fill-items: [] #bazılarında fill-items kullanmak istemiyorum malum özel menüler yapacağım için.
+    menu-adi: "      &6İnek Ahırı Paneli"
+        1:
+          material: PLAYER_HEAD
+          Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+#          model: 1807 #custommodeldata desteği tabi istenirse.
+          quantity: 1
+          name: "&9&lAhır Paneli"
+          lore:
+            - "&7Ahırdaki hayvanlarını görebilirsin"
+            - "&7Hayvanları alıp başka hayvanlarda koyabilirsin."
+            - ""
+            - "&7Ahırdaki Hayvanlar: &e%ahir_inek_hayvan_sayisi%&7/%ahir_inek_maxs_hayvan_sayisi%"
+            - "&7Ahır panelini açmak için &esol-tıkla"
+          type: "ahir"
+          slot: 10
+        2:
+          material: RED_BED
+          quantity: 1
+          name: "&9&lÇifleştirme Paneli"
+          lore:
+            - "&7Hayvanları buradaki menüye yerleştirerek çifleştirebilirsin"
+            - "&7Hayvanları envanterine aldığından emin ol."
+            - ""
+            - "&7Çifleştirme panelini açmak için &esol-tıkla"
+          type: "ciflestirme"
+          slot: 11
+        3:
+          material: STONECUTTER
+          quantity: 1
+          name: "&9&lHayvan Kesim"
+          lore:
+            - "&7Hayvanları keseceğin menü"
+            - "&7Kasabımız senin için itinayla kesecektir."
+            - ""
+            - "&7Kesim panelini açmak için &esol-tıkla"
+          type: "kesim"
+          slot: 12
+        4:
+          material: WHEAT
+          quantity: 1
+          name: "&9&lYem Deposu"
+          lore:
+            - "&7Buradan hayvanlarına yem koyabilirsin"
+            - "&7Stoğunu bolca doldur."
+            - "&7Yem Stok: &f%ahir_inek_yem_stok%&7/&f%ahir_inek_yem_max_stok"
+            - ""
+            - "&7Yem Deposu panelini açmak için &esol-tıkla"
+          type: "ahiryemlik"
+          slot: 14
+        5:
+          material: BARREL
+          quantity: 1
+          name: "&9&lAhır Depo"
+          lore:
+            - "&7Burada ahırda üretilen ürünler bulunur"
+            - "&7Üretilen ürünleri alıp kullanabilirsin."
+            - "&7Dilersen de satabilirsin."
+            - "&7Ahır Stok: &f%ahir_inek_depo_stok%&7/&f%ahir_inek_depo_max_stok"
+            - ""
+            - "&7Ahır Deposu panelini açmak için &esol-tıkla"
+          type: "ahirdepo"
+          slot: 15
+        6:
+          material: ENDER_PEARL
+          quantity: 1
+          name: "&9&lAhır Taşıma"
+          lore:
+            - "&7Ahır eşyası envanterine gelecektir."
+            - "&7dilediğin yere yerleştirebilirsin."
+            - ""
+            - "&7Ahırını taşımak için &esol-tıkla"
+          type: "tasima"
+          slot: 16
+
+
+
+
+# buradaki amaç özelleştirilebilir olmasıdır ve başka ahırlar oluşturursak buraya onları ekleyip dilediğimiz gibi düzenlemeliyiz.

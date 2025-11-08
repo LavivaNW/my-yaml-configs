@@ -1,0 +1,184 @@
+butonlar:
+
+  standart-ahir-butonu:  # burada isim koyarak yeni butonlar oluşturmak için. bazı özel yerleri değiştirmek istediğimizde buradan yeni buton ekleyip ahır menüsünde kullanalım die.
+    buton-adi: ahir #type kısmında ayarlanmış kısımlar için bu menü açılacak.
+    size: 54 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    menu-adi: "&6%ahir-panel-item% Paneli &7(&fSayfa: %page%/%page_maxs%&7)"
+    fill-items: 
+      material: GRAY_STAINED_GLASS_PANEL
+      slots: 45,46,47,48,49,50,51,52,53
+    hayvanlarin-koyulacaği-slotlar: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44
+        1: #type kısmında ayarlanmış butondur. buradaki butondaki menüleri özelleştirmeye yarar.
+          material: SPYGLASS
+#          model: 1807 #custommodeldata desteği tabi istenirse.
+          quantity: 1
+          name: "&6&lFiltreleme"
+          secili-filtre: "&a> &f" #filtre seçiliyken yazı rengi ve başında ok olması için.
+          normal-renk: "&7" #seçili değilken bu şekilde gri renk olması için
+          lore: #koyulacak-hayvanlar kısmındaki hayvan isimlerini alıcak. amaç hayvanları kategorize ederek 
+            - "&7Tümü"
+            - "&7%hayvan-erkek%"
+            - "&7%hayvan-dişi%"
+            - "&7%hayvan-yetişkin%"
+            - "&7%hayvan-ergen%"
+            - "&7%hayvan-bebek%"
+            - "&7%hayvan-hasta%"
+            - ""
+            - "&7Filtreyi değiştirerek kategorize edebilirsin."
+            - "&7Değiştirmek için &esağ ve sol tıkla"
+          type: "filtre" #burdaki type ise eğer material kısmına yazılırsa doğrudan bu buton kullanılsın die kolaylık amaçlı itemlerede eklenir.
+          slot: 49
+        2:
+          material: CHEST
+          quantity: 1
+          name: "&9&lAna Menü"
+          lore:
+            - ""
+            - "&7Ana panel menüsüne dönmek için &esol-tıkla"
+          type: "ana-menu"
+          slot: 48
+        3: #bu butonlar eğer başka sayfa varsa görünecek.
+          material: PAPER
+          quantity: 1
+          name: "&f&lSonraki Sayfa %page%/%page_maxs%"
+          lore:
+            - "&7Hayvanları keseceğin menü"
+            - "&7Kasabımız senin için itinayla kesecektir."
+            - ""
+            - "&7Kesim panelini açmak için &esol-tıkla"
+          type: "sonraki-sayfa" #burdaki type ise eğer material kısmına yazılırsa doğrudan bu buton kullanılsın die kolaylık amaçlı itemlerede eklenir.
+          slot: 52
+        4: #bu butonlar eğer başka sayfa varsa görünecek.
+          material: PAPER
+          quantity: 1
+          name: "&f&lSonraki Sayfa %page%/%page_maxs%"
+          lore:
+            - "&7Hayvanları keseceğin menü"
+            - "&7Kasabımız senin için itinayla kesecektir."
+            - ""
+            - "&7Kesim panelini açmak için &esol-tıkla"
+          type: "onceki-sayfa" #burdaki type ise eğer material kısmına yazılırsa doğrudan bu buton kullanılsın die kolaylık amaçlı itemlerede eklenir.
+          slot: 46
+
+  standart-ciflesme-butonu:  # burada isim koyarak yeni butonlar oluşturmak için. bazı özel yerleri değiştirmek istediğimizde buradan yeni buton ekleyip ahır menüsünde kullanalım die.
+    buton-adi: ciflestirme #type kısmında ayarlanmış kısımlar için bu menü açılacak.
+    size: 36 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    fill-items: 
+      material: GRAY_STAINED_GLASS_PANEL
+      slots: 0,1,2,3,4,5,6,7,8,9,13,17,18,19,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35
+    ciflesme-slot: 10,12 #bu 2 slota cinsiyeti fark etmeksizin 2 farklı cinsiyette fakat aynı türde hayvan koyarak çifleştirme sağlanacak.
+    doğum-slot: 16 #doğacak hayvan bu slotda olucak
+    menu-adi: "&6Çifleştirme Paneli"
+        1:
+          material: RED_BED
+          quantity: 1
+          name: "&e&lÇifleştir"
+          lore:
+            - "&7Hayvanları aynı tür ve cins olarak slotlara yerleştirdiysen"
+            - "&7ve deponda çifleştirebilmek için yeterli miktarda yem olmalı."
+            - ""
+            - "&bNot: &7çifleşme başarısız olursa hayvanların geri verilir."
+            - "&bNot: &7Kısır hayvanlar çifleşemez."
+            - ""
+            - "&7Çifleştirme Maliyeti: &e%çifleştirme-maliyeti%"
+            - ""
+            - "&7Çifleştirmeyi başlatmak için &esol-tıkla"
+          type: "ciflestirme-start"
+          slot: 14
+        2:
+          material: CHEST
+          quantity: 1
+          name: "&9&lAna Menü"
+          lore:
+            - ""
+            - "&7Ana panel menüsüne dönmek için &esol-tıkla"
+          type: "ana-menu"
+          slot: 31
+
+  kesim-butonu:  # burada isim koyarak yeni butonlar oluşturmak için. bazı özel yerleri değiştirmek istediğimizde buradan yeni buton ekleyip ahır menüsünde kullanalım die.
+    buton-adi: kesim #type kısmında ayarlanmış kısımlar için bu menü açılacak.
+    size: 27 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    fill-items: 
+      material: GRAY_STAINED_GLASS_PANEL
+      slots: 0,1,2,3,4,5,6,7,8,9,13,17,18,19,20,21,22,23,24,25,26
+    kesim-slot: 11 #doğacak hayvan bu slotda olucak
+    menu-adi: "&6Hayvan Kesim Paneli"
+        1:
+          material: ANVIL
+          quantity: 1
+          name: "&e&lKesimi Onayla"
+          lore:
+            - "&7Hayvan kesilecek ve ürünler"
+            - "&7doğrudan depoya gönderilecek."
+            - ""
+            - "&7Kesimi onaylamak için &esol-tıkla"
+          type: "kesim-onay"
+          slot: 15
+        2:
+          material: CHEST
+          quantity: 1
+          name: "&9&lAna Menü"
+          lore:
+            - ""
+            - "&7Ana panel menüsüne dönmek için &esol-tıkla"
+          type: "ana-menu"
+          slot: 22
+
+
+  yem-butonu:  # burada isim koyarak yeni butonlar oluşturmak için. bazı özel yerleri değiştirmek istediğimizde buradan yeni buton ekleyip ahır menüsünde kullanalım die.
+    buton-adi: ahiryemlik #type kısmında ayarlanmış kısımlar için bu menü açılacak.
+    size: 54 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    fill-items: 
+      material: GRAY_STAINED_GLASS_PANEL
+      slots: 0,1,2,3,4,5,6,7,8,9,17,18,26,27,35,36,44,45,46,47,49,51,52,53
+    yem-slotlari: 10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,37,38,39,40,41,42,43 #doğacak hayvan bu slotda olucak
+    menu-adi: "&9&lYem Deposu"
+        1:
+          material: BARREL
+          quantity: 1
+          name: "&e&lYem Depo Bilgi"
+          lore:
+            - "&7Toplam Yem: &f%depo-yem-puan%&7/&f%depo-maxs-yem-puan%"
+            - "&7Yem tüketim miktarı: &f%hayvanlar-yem-tüketim-miktarı%"
+            - ""
+            - "&7Envanterindeki yemlere &esol-tıkla &7ekleyebilirsin."
+          slot: 50
+        2:
+          material: CHEST
+          quantity: 1
+          name: "&9&lAna Menü"
+          lore:
+            - ""
+            - "&7Ana panel menüsüne dönmek için &esol-tıkla"
+          type: "ana-menu"
+          slot: 48
+
+
+  ahirdepo-butonu:  # burada isim koyarak yeni butonlar oluşturmak için. bazı özel yerleri değiştirmek istediğimizde buradan yeni buton ekleyip ahır menüsünde kullanalım die.
+    buton-adi: ahirdepo #type kısmında ayarlanmış kısımlar için bu menü açılacak.
+    size: 54 #9,18,27,36,45,54 gibi menü büyüklüğü.
+    fill-items: 
+      material: GRAY_STAINED_GLASS_PANEL
+      slots: 0,1,2,3,4,5,6,7,8,9,17,18,26,27,35,36,44,45,46,47,49,51,52,53
+    depo-slotlari: 10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,37,38,39,40,41,42,43 #doğacak hayvan bu slotda olucak
+    menu-adi: "&9&lAhır Depo"
+        1:
+          material: EMERALD
+          quantity: 1
+          name: "&e&lTümünü Sat"
+          lore:
+            - ""
+            - "&7Depolanmış herşeyi satmak için tıkla."
+          type: "satis-item"
+          slot: 50
+        2:
+          material: CHEST
+          quantity: 1
+          name: "&9&lAna Menü"
+          lore:
+            - ""
+            - "&7Ana panel menüsüne dönmek için &esol-tıkla"
+          type: "ana-menu"
+          slot: 48
+
+# buradaki amaç özelleştirilebilir olmasıdır ve başka ahırlar oluşturursak buraya onları ekleyip dilediğimiz gibi düzenlemeliyiz.
