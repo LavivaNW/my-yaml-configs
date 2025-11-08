@@ -1,0 +1,10 @@
+# Bu dosyada, hayvanların yakalanabileceği hastalıkları tanımlayabilirsiniz.
+# Her hastalığın bir adı, açıklaması ve sistem tarafından okunacak bir 'etkisi' olmalıdır.
+# Şu anki desteklenen etkiler:
+#   - KISIRLIK: Hayvanın çiftleşmesini engeller.
+
+hastaliklar:
+  kisirlik:
+    isim: "&cKısırlık"
+    aciklama: "&7Bu hayvan artık üreyemez."
+    etki: "KISIRLIK"

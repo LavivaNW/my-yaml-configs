@@ -1,0 +1,33 @@
+ahirlar:
+
+  inek_ahir:
+    mob: COW #Burada diğer ahırlar için farklı hayvan ayarlanabilir istediğiniz hayvanı seçmek için.
+    menu-adı: "&e%player% &7Inek ahırı &e%ahir_inek_hayvan_sayisi%&7/%ahir_inek_maxs_hayvan_sayisi%" #oluşan hayvanın ismi
+    ahir-panel-item: #bu kısım menude kullanılacak ve ahır taşıma itemi olarakta kullanılacak.
+      material: PLAYER_HEAD
+      name: '&6Inek Ahırı'
+    koyulacak-hayvanlar: #hayvanlar.yml ayarlanan hayvanlar burada isteğe göre hangi hayvanların koyulabileceği belirlenecek. ayrıca bu hayvanlar ahır oluşmamışsa koymaya çalışıldığında ahır oluşturacak.
+       - inek-1
+       - buzağı
+       - montofonineği
+       - bebekinek
+    yemler:  #yemler.yml de ayarlanan ahırın yemlik deposuna koyulacak yemleri buradan belirlenecek.
+       - inek-yem1
+       - inek-yem2
+    ahir-kapasite: 100 #bu ahıra 100 hayvan koyulabilir. bunada yükseltme sistemi eklenecek şekilde kodlayabilirsin.
+    depo-yem-kapasite: 25000 #bunada yükseltme sistemi eklenecek şimdilik böyle kodla sen tabi ilerde geliştirecek şekilde yapaarsan kodu zorlanmayız. bu arada depoya eklenen yemler geri alınamaz. ve bu kapasite yemlerde yem puanına göre hesaplanmalı.
+    depo-yem-kapasite-genel: true # eğer genel kapasite aktif edilmişse depoya eklenecek toplam yem miktarı 25.000 olacaktır false olursa altdaki değer aktif olur ve her bir ürün için kapasite belirlenir.
+    depo-yem-tekli-item-kapasite: 10000 #depodaki her yem maxs bu kadar stoklanır.
+    depo-kapasitesi: 10000    # yükseltme sistemi eklenecek şekilde kodla şimdilik kapasite limiti burdan ayarlanıcak.
+    depo-kapasite-genel: true #buda yemde olduğu gibi aynı mantıktır true olursa üsteki değer aktif olur ve ürünlerden toplam bu kadar stoklanır ve dolduğunda ürünler satılmazsa üretim durur.
+    depo-tekli-item-kapasite: 10000 #depodaki her ürün maxs bu kadar stoklanır.
+    depo-item-alma: true   # bu değer aktifse depodaki ürünlerden alabilir.
+    depo-toplu-sat: true   # tek tıkla depodaki tüm ürünleri satabilir. false ise yukardaki değerin true olması şart çünkü depodaki itemleri alıp kendisi markette satmalı.
+    çifleştirme-maliyeti: 30 #Burası yemlerin puanları olucak saman: 5 puan dielim buğday: 1 puan gibi olucak. maliyetde orada yazan puan cinsinden hesaplanıcak.
+    yem-aktif: true    # Yem bölümünü aktif etmek için kullanılır kapalı ise hiç bir hayvan yemle çalışmaz. yem sistemini kapatmak isteyenler için.
+    yem-açlık: false    # açlık true ise hayvanlar yem bitince üretim yapmaz.hayvanlarda büyümez. depoda yem olması şarttır. false ayarlanırsa çalışmaya devam eder ve bi altdaki satırı ayarlayabilirsin.
+    yem-durum: 30%   #burası üretim miktarını etkiler. yem varsa 100% verimle çalışır yoksa burada yazdığı gibi 30% verimle hesaplaması ise inekler toplam 100 kova süt üretiyosa açken 30 kova üretirler.
+    yem-hayvan-büyüme: 5 #yavru hayvanlarda depoda yem yoksa 5x dah geç büyür. yani 30 dkk da büyüyen hayvan (5x30)= 150dkk da büyür.
+
+
+

@@ -1,0 +1,28 @@
+çok detaylı bir hayvan sistemi yapmak istiyorum.
+
+
+
+ben örnek olsun die örnek configler yaptım tabi bunlar geliştirilip eksik kısımlarıda karışık anlaşılmayan kısımlarıda tamamlanabilir.
+Detaylara gelirsek
+
+1- ahır oluşturma kısmı oyuncunun ahırı yoksa ahırlar kısmında ayarlanan "koyulacak-hayvanlar" ile sağ tık ile koyulmaya çalışıldığında ahır oluşturacak ahır oluşmuşsa eğer doğrudan ahıra eklenecek.
+olası sorun: eğer koyulacak-hayvanlarda bir hayvan farklı ahırlarada eklenmişse örnek "inek-1" hem koyun ahırına hemde inek ahırına eklenmişse ve oyuncunun iki ahırıda oluşmamışsa ve bunu sağ tık ile kullandığında hangi ahırı oluşturması gerektiğini seçeceği bir menü olmalı. hangi ahırı isterse onu oluştursun.
+olası sorun 2: ilk defa ahır oluşturunca oluşturduğu hayvanda ahıra eklenmeli çünkü o sadece ahır oluşturma için kullanılmıyo. buna dikkat edelim.
+
+2- ahıra hayvan ekleme kısmı: bu kısım önemli ahır oluşturulduktan sonra elimizdeki hayvana sağ tıklayarak yada yere koyarak yada eğilip sağ tıklayarak doğrudan ahıra eklenmeli.
+3- ahıra hayvanları eklediğimiz gibi onları envanterimize geri alabilmeliyiz bunu istememin nedeni hayvan çifleştirme paneline koymak için yada hayvan kesim paneline koyup kesmek için yada oyuncular bu inekleri başkalarına satabilsin die.
+
+4- sayfa desteği mükemmel olmalı sınırsız sayfa eklenebilmeli.
+
+5- Ahırı temsil eden hayvan yani ilk ahırı oluşturduğumuzda oluşan hayvan ölümsüz olmalı. o yanarak, boğularak kısaca hiç bir şekilde hasar almamalı.
+6- çifleştirme panelinde sadece yetişkin hayvanlar ve aynı cins hayvanlar çifleştirilmeli.
+
+
+zaten ben diğer tüm bilgileri detayları ile örnek menü yapılandırmalarına ekledim. neredeyse detaylı olarak herşeyi anlattım orada ve orada olmayan kısımları buraya yazıyorum.
+
+büyüme olayı: doğan yavrular ahıra eklenirse büyüme olayı başlamalı ve eklenir eklenmez yem tüketmeli yem yoksa uyarı gidebilir hayvanların büyümesi için depoda yem olmalı die. ve yem eklendiğinde hayvanın büyümesi başlar
+
+
+performanslı olması için sistemi cok performanslı kodlamanı istiyorum. bunu büyük bir sunucuda çalıştıracağım.
+
+bunları anladıysan sana yapılandırmalarımı göndereceğim.

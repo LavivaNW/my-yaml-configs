@@ -1,0 +1,223 @@
+hayvanlar:
+ inek-1:
+   Isim: "&6İnek (Dişi)"
+   Material: PLAYER-HEAD
+   Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+   Lore:
+     - "&7Tür: &eİnek"
+     - "&7Yaş: &fYetişkin"
+     - "&7Cinsiyet: &fDişi"
+     - "&7Üretim Süresi: &f10 Dkk"
+     - "&7Üretim Miktarı: &f1-5 Kova"
+     - "&7Hastalık: &a%inek_doğum-yapma%"
+     - "&7Et/Deri Miktarı: &f40-60 Et &7/ &710-20 Deri"
+     - ""
+     - "Çifleşme: %çifleşme-bekleme-süresi%"
+   Cinsiyet: "Dişi"
+   Yaş: Yetişkin
+   Kesim-Eşyaları:   #Hayvan kesildiğinde kesen kişiye verilecek itemler.
+     item1:
+       Material: BEEF
+       Miktar: 40-60 # 40 ile 60 arasında rastgele et vericek.
+       Sans: 100 # 100% kesin vericek.
+     item2:
+       Material: LEATHER
+       Miktar: 10-20 # 10 ile 20 arasında rastgele deri vericek.
+       Sans: 100 # 100% kesin vericek.
+     item3:
+       Material: BONE
+       Miktar: 5-25 # 5 ile 25 arasında rastgele kemik vericek.
+       Sans: 100 # 100% kesin vericek.
+   Üretim Eşyaları:  #Farklı hayvanlar içinde bu ayar böyle olursa çok rahat ayarlanır. depoya gidecek hayvanın ürettiği eşyalar.
+     item1:
+       Material: MILK_BUCKET
+       Miktar: 1-5 # 1-5 arası depoya süt göndericek.
+       Sans: 100  #100% şansla üretilecek. kesin yani.
+       kalici: true #depodaki stoğu 0 olursa oradan item kaldırılır ancak bu ayar item için true ise stoğu 0 olsa bile kalıcı olur.
+     item2:
+       Material: MILK_BUCKET 
+       Name: "&bMor Süt (Yüksek Kalite)" #bu gibi ayarlamalar diğer eşyalar içinde yapılabilir olmalı. aynı şekilde loreside ayarlanabilmeli.
+       Custom-Model-Data: 1001
+       Miktar: 1-7 # 1-5 arası depoya süt göndericek.
+       Sans: 30  #30% şansla üretilecek. nadirde olsa güzel süt üretsin.
+       kalici: false #depodaki stoğu 0 görünmez olur ancak stoğu artınca menüde aktif olur.
+   Üretim-süresi: 10m # 10 dkk da bir üretimi ayarlanmış eşyaları üreticek.
+   Yem-tüketim: 10    #hayvanın tüketeceği yem-puanı miktarı. burada yem tüketim süresi performans için her üretimden sonra yemlikten eksilecek. böylelikle lag yapmaz.
+   Hastalık: # hastalık.yml den belirlenen hastalığı alma şansı.
+     kisirlik: 10%
+   Çifleşme-Şans: 30% #Hayvanın başarı ile doğum yapma şansı.
+   Çifleşme-bekleme-süresi: 7d #gerçek gün olarak 7 günde bir çifleşsin istiyorum dişiler.
+   Doğum-miktarı: #Doğum başarılı olursa kaç hayvan doğuracağı şansa göre belirlenir.
+      - 1: 80%    #burası "miktar:şans şeklinde" şeklinde
+      - 2: 20%    #Buradan anlayacağımız tek hayvan 80% şansla, ikiz şansı 20%, üçüz şansı 1%.
+      - 3: 1%
+   Doğurabileceği-hayvanlar: #Hayvanın doğumu başarılı olursa doğuracağı hayvanın seçimi. Not: Bu belirlenen hayvanlar hayvanlar.yml de olmalı.
+      - bebek-inek-1: 65%        #40% şansla bu hayvan seçilebilir.
+      - bebek-inek-2: 30%        #NOT: doğum başarılı olursa bu şanslara göre içlerinden biri seçilir / ikiz doğurursa buradan seçilen hayvan 2 olarak hesaplanır.
+      - bebek-inek-3: 5%         #farklı bir bebek inek türleri için
+      
+ inek-2:
+   Isim: "&6İnek (Erkek)"
+   Material: PLAYER-HEAD
+   Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+   Lore:
+     - "&7Tür: &eİnek"
+     - "&7Yaş: &fYetişkin"
+     - "&7Cinsiyet: &fDişi"
+     - "&7Hastalık: &a%inek_doğum-yapma%"
+     - "&7Et/Deri Miktarı: &f40-60 Et &7/ &710-20 Deri"
+     - ""
+     - "Çifleşme: %çifleşme-bekleme-süresi%"
+   Cinsiyet: "Erkek"
+   Yaş: Yetişkin
+   Kesim-Eşyaları:   #Hayvan kesildiğinde kesen kişiye verilecek itemler.
+     item1:
+       Material: BEEF
+       Miktar: 40-60 # 40 ile 60 arasında rastgele et vericek.
+     item2:
+       Material: LEATHER
+       Miktar: 10-20 # 10 ile 20 arasında rastgele deri vericek.
+     item3:
+       Material: BONE
+       Miktar: 5-25 # 5 ile 25 arasında rastgele kemik vericek.    
+   Üretim Eşyaları: [] #Hayvan birşey üretmeyeceği için boş bırakılıyor.
+   Üretim-süresi: 0m # üretim olmayacağı için 0
+   Yem-tüketim: 10    #hayvanın tüketeceği yem-puanı miktarı.
+   Çifleşme-bekleme-süresi: 1d #erkekler ise günde 1 defa çifleşsin. ancak dişiler gibi daha uzun değilde kısa beklesinler.
+   Hastalık: # hastalık.yml den belirlenen hastalığı alma şansı.
+     kisirlik: 10%
+                      
+                      
+ bebek-inek-1:
+   Isim: "&6Bebek İnek (Erkek)"
+   Material: PLAYER-HEAD
+   Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+   Lore:
+     - "&7Tür: &eİnek"
+     - "&7Yaş: &fBebek"
+     - "&7Cinsiyet: &bErkek"
+     - "&7Hastalık: &f%inek_doğum-yapma%" #Bu kısım bebek ve ergenler için belirsiz olabilir çünkü altdaki büyümede dönüşürken rastgele belirlenecek zaten büyüğüdü hayvanda.
+     - "&7Et/Deri Miktarı: &f0-2 Et &7/ &f0-2 Deri"
+   Cinsiyet: "Erkek"
+   Yaş: Bebek
+   Kesim-Eşyaları:   #Hayvan kesildiğinde kesen kişiye verilecek itemler.
+     item1:
+       Material: BEEF
+       Miktar: 0-2 
+     item2:
+       Material: LEATHER
+       Miktar: 0-2
+     item3:
+       Material: BONE
+       Miktar: 0-2
+   Üretim Eşyaları: [] #Hayvan birşey üretmeyeceği için boş bırakılıyor.
+   Üretim-süresi: 0m # üretim olmayacağı için 0
+   Yem-tüketim: 20    #hayvanın büyümek için tüketeceği yem-puanı miktarı.
+   Yem-yeme-süresi: 10m # her 10 dkk da bir yukardaki belirlenen yemi yiycek. altdaki sürede ona göre ayarlanmış 30 dkk sonrada büyüycek.
+   Büyüme-Süresi: 30m # 30 dakika sonra altdaki belirlenen hayvana dönüşecek.
+   Büyüme-Dönüşüm: inek-buzağı-1    # yukardaki ayarlanan süre tamamlandıktan sonra hangi tür-hayvana dönüşeceği hayvanı belirleyebiliriz.
+   
+ bebek-inek-2:
+   Isim: "&6Bebek İnek (Dişi)"
+   Material: PLAYER-HEAD
+   Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+   Lore:
+     - "&7Tür: İnek"
+     - "&7Yaş: Bebek"
+     - "&7Cinsiyet: Dişi"
+     - "&7Üretim Süresi: 10 Dkk"
+     - "&7Üretim Miktarı: Henüz Üretemez."
+     - "&7Hastalık: %inek_doğum-yapma%" #Bu kısım bebek ve ergenler için çıkartılabilir çünkü altdaki büyümede dönüşürken rastgele belirlenecek zaten büyüğüdü hayvanda.
+     - "&7Et/Deri Miktarı: 0-2 Et / 0-2 Deri"
+   Cinsiyet: "Dişi"
+   Yaş: Bebek
+   Kesim-Eşyaları:   #Hayvan kesildiğinde kesen kişiye verilecek itemler.
+     item1:
+       Material: BEEF
+       Miktar: 0-2 
+     item2:
+       Material: LEATHER
+       Miktar: 0-2
+     item3:
+       Material: BONE
+       Miktar: 0-2
+   Üretim-süresi: 0 # bebek olduğu için üretemeyecek
+   Yem-tüketim: 20    #hayvanın büyümek için tüketeceği yem-puanı miktarı.
+   Yem-yeme-süresi: 10m # her 10 dkk da bir yukardaki belirlenen yemi yiycek. altdaki sürede ona göre ayarlanmış 30 dkk sonrada büyüycek.
+   Büyüme-Süresi: 30m # 30 dakika sonra altdaki belirlenen hayvana dönüşecek.
+   Büyüme-Dönüşüm: inek-buzağı-2    # yukardaki ayarlanan süre tamamlandıktan sonra hangi tür-hayvana dönüşeceği hayvanı belirleyebiliriz.
+   
+
+
+
+
+ inek-buzağı-1:
+   Isim: "&6Buzağı (Erkek)"
+   Material: PLAYER-HEAD
+   Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+   Lore:
+     - "Tür: İnek"
+     - "Yaş: Ergen"
+     - "Cinsiyet: Erkek"
+     - "Hastalık: %inek_doğum-yapma%"  #Bu kısım bebek ve ergenler için çıkartılabilir çünkü altdaki büyümede dönüşürken rastgele belirlenecek zaten büyüğüdü hayvanda.
+     - "Et/Deri Miktarı: 2-10 Et / 2-5 Deri"
+   Cinsiyet: "Erkek"
+   Yaş: Ergen
+   Kesim-Eşyaları:   #Hayvan kesildiğinde kesen kişiye verilecek itemler.
+     item1:
+       Material: BEEF
+       Miktar: 2-10 
+     item2:
+       Material: LEATHER
+       Miktar: 2-5
+     item3:
+       Material: BONE
+       Miktar: 2-6
+   Üretim Eşyaları: [] #Hayvan birşey üretmeyeceği için boş bırakılıyor.
+   Üretim-süresi: 0m # üretim olmayacağı için 0
+   Yem-tüketim: 20    #hayvanın büyümek için tüketeceği yem-puanı miktarı.
+   Yem-yeme-süresi: 10m # her 10 dkk da bir yukardaki belirlenen yemi yiycek. altdaki sürede ona göre ayarlanmış 30 dkk sonrada büyüycek.
+   Büyüme-Süresi: 60m # 30 dakika sonra altdaki belirlenen hayvana dönüşecek.
+   Büyüme-Dönüşüm: inek-2   # yukardaki ayarlanan süre tamamlandıktan sonra hangi tür-hayvana dönüşeceği hayvanı belirleyebiliriz.
+   
+ inek-buzağı-2:
+   Isim: "&6Buzağı (Dişi)"
+   Material: PLAYER-HEAD
+   Texture: "BlaskfjafasjFJsa4124kask4kak4aka4k"
+   Lore:
+     - "Tür: İnek"
+     - "Yaş: Ergen"
+     - "Cinsiyet: Dişi"
+     - "Üretim Süresi: 10 Dkk"
+     - "Üretim Miktarı: Henüz Üretemez."
+     - "Hastalık: %inek_doğum-yapma%"  #Bu kısım bebek ve ergenler için çıkartılabilir çünkü altdaki büyümede dönüşürken rastgele belirlenecek zaten büyüğüdü hayvanda.
+     - "Et/Deri Miktarı: 0-2 Et / 0-2 Deri"
+   Cinsiyet: "Erkek"
+   Yaş: Ergen
+   Kesim-Eşyaları:   #Hayvan kesildiğinde kesen kişiye verilecek itemler.
+     item1:
+       Material: BEEF
+       Miktar: 2-10 
+     item2:
+       Material: LEATHER
+       Miktar: 2-5
+     item3:
+       Material: BONE
+       Miktar: 2-6
+   Üretim Eşyaları: [] #Hayvan birşey üretmeyeceği için boş bırakılıyor.
+   Üretim-süresi: 0m # üretim olmayacağı için 0
+   Yem-tüketim: 20    #hayvanın büyümek için tüketeceği yem-puanı miktarı.
+   Yem-yeme-süresi: 10m # her 10 dkk da bir yukardaki belirlenen yemi yiycek. altdaki sürede ona göre ayarlanmış 30 dkk sonrada büyüycek.
+   Büyüme-Süresi: 60m # 30 dakika sonra altdaki belirlenen hayvana dönüşecek.
+   Büyüme-Dönüşüm: inek-1   # yukardaki ayarlanan süre tamamlandıktan sonra hangi tür-hayvana dönüşeceği hayvanı belirleyebiliriz.
+   
+   
+   
+   
+   
+   #Notlar: 
+   # 1- Kesim-Eşyaları kısmında altda listelenen eşyalara sınırsız eşya eklenebilir. ayrıca buraya custommodeldata gibi destek eklenecek.
+   # Üretim eşyalarıda aynı şekilde alta doğru sınırsız eklenebilmeli. ki zaten listeye bakarsan fark edeceksin diğer ayarlarıda bu şekilde yapmamın nedeni alta doğru sınırsız ihtimal eklemek için.
+   # bebek hayvanlarda hastalık yok çünkü dönüştüğünde dönüşürken hastalık orda devreye girecek.
+   # inek-1 deki ayarları altdaki ineklere eklemedim üşendim ama onlarda da aynı ayarlar geçerli olucak özellikle üretim eşyalarındaki şans olaylarını kastediyorum.
+   

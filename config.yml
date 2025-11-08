@@ -1,0 +1,140 @@
+config:
+  version: 1.1.1
+  # Language code for messages and GUI texts.
+  # Supported languages: 'en_EN' (English), 'tr_TR' (Turkish), 'pl_PL' (Polish), 'de_DE' (German), 'fr_FR' (French)
+  lang: tr_TR
+
+
+database:
+  # Database type used for storing plugin data.
+  # Currently, do not change this from SQLITE.
+  type: SQLITE
+  #MySQL database host
+  mySQLHost: localhost
+  #MySQL connection port number
+  mySQLPort: 3306
+  #MySQL database name
+  mySQLDatabase: db
+  #MySQL database user
+  mySQLUser: root
+  #MySQL user's password
+  mySQLPassword: ""
+  #MySQL table names
+  tableNames:
+    auctions: "auctions"
+    players: "players"
+  
+disabled-worlds:
+  # If a valid world is listed here, players will not
+  # be able to place or break any spawners, vanilla or custom
+  # in that world.
+  - testWorld
+  
+
+
+auto-save:
+  # Auto-saving backs up stored data every x seconds.
+  # This is needed to not lose any data upon server crashes.
+  # interval = in seconds, 300 is recommended.
+  interval: 300
+  # Should we log auto-save messages to console, it might help you
+  # spot errors if any occur. 'true' is recommended.
+  console-log: true
+
+
+# Bu ayarlar ile dünyadaki hayvanlarla oluşacak bugları gidermek içindir.
+# Aklıma gelenler bunlar seninde varsa aklına gelen fikirler bana bildir.
+world-general-settings:
+  hayvan-çifleşmeleri-engelle: true #Normal dünyadaki hayvanların çifleşmelerini engellemek için.
+  süt-sağma-engelle: true #vanilla ineklerden süt sağılmasını engellemek.
+  mantar-inek-etkileşim-engelle: true #mantar ineklerden süt sağımını ve kase ile sağ tıklayınca güveç vermesini engelleme.
+
+
+
+#Bu ayar hayvanların ahırlara nasıl ekleneceğini düzenlemek içintir. bu ayarlardan bazıları false yapılırsa o ekleme türü iptal edilir.
+hayvan-havaya-sağ-tiklayarak-ekleme: true
+hayvan-shift-sağ-tiklayarak ekleme: true
+hayvan-yere-sağ-tiklayarak ekleme: true
+ahir-panelinden-sağ-sol-tiklayarak-ekleme: true
+
+
+
+#yem deposundaki ve ahır deposundaki görünecek itemlerin loreside buradan ayarlanabilir.
+yemvedepo-item-loreleri:
+  yem-loresi-genel: #ahırda yem deposu genel olarak ayarlanmışsa itemlerde bu lore gösterilmeli. false ayarlanırsa altdaki item başı stok loresi gösterilmeli.
+    material: %material-id%
+    name: "%material-name%" #normal name ayarlanmışsa onu alır forcename ayarlanmışsa onu alır.
+    lore:
+      - "&7Yem Miktarı: &f%material-yem-miktarı%"
+      - ""
+      - "&7Yem Limiti: &a%depo-yem-kapasite%"
+      - "&7%yem-doluluk-orani%" #bunun için &7[&f========&7] böyle bir bar düşündüm ve doluluk arttıkca &a ile o barlar dolmalı. 
+  yem-loresi-item:
+    material: %material-id%
+    name: "%material-name%" #normal name ayarlanmışsa onu alır forcename ayarlanmışsa onu alır.
+    lore:
+      - "&7Yem Miktarı: &f%material-yem-miktarı%"
+      - ""
+      - "&7Yem Limiti: &a%depo-item-yem-kapasite%"
+      - "&7%yem-item-doluluk-orani%" #bunun için &7[&f========&7] böyle bir bar düşündüm ve doluluk arttıkca &a ile o barlar dolmalı. 
+  depo-loresi-genel:
+    material: %material-id% #üretilen eşyalardan çekeceği için böyle genel birşey yaptım tabi sen bunları koymana bile gerek kalmadanda yapabilirsin ben sadece detaylı anla die.
+    name: "%material-name%" #normal name ayarlanmışsa onu alır forcename ayarlanmışsa onu alır.
+    lore:
+      - "Ürün Miktarı: %material-ürün-miktarı%"
+      - ""
+      - "Ürün Limiti: &a%depo-item-kapasite%" #
+      - "%depo-item-doluluk-orani%" #bunun için &7[&f========&7] böyle bir bar düşündüm ve doluluk arttıkca &a ile o barlar dolmalı. 
+      - ""
+      - "&e64x &7Almak için &eSol-Tıkla"  #bu işlevi depo itemine eklemeyi unutma.
+      - "&7Envanterin dolana kadar almak için &eSağ-Tıkla" #bu işlevi depo itemine eklemeyi unutma.
+  depo-loresi-item:
+    material: %material-id% #üretilen eşyalardan çekeceği için böyle genel birşey yaptım tabi sen bunları koymana bile gerek kalmadanda yapabilirsin ben sadece detaylı anla die.
+    name: "%material-name%" #normal name ayarlanmışsa onu alır forcename ayarlanmışsa onu alır.
+    lore:
+      - "Ürün Miktarı: %material-ürün-miktarı%"
+      - ""
+      - "Ürün Limiti: &a%depo-tekli-item-kapasite%" #
+      - "%tekli-item-doluluk-orani%" #bunun için &7[&f========&7] böyle bir bar düşündüm ve doluluk arttıkca &a ile o barlar dolmalı. 
+      - ""
+      - "&e64x &7Almak için &eSol-Tıkla" #bu işlevi depo itemine eklemeyi unutma.
+      - "&7Envanterin dolana kadar almak için &eSağ-Tıkla" #bu işlevi depo itemine eklemeyi unutma.
+
+#Dünyadaki hayvanları öldürünce belirli şans ile hayvan.yml hayvanların düşmesini sağlama.
+mob-death:
+  mob: COW
+    drops1:
+      mob1:
+        mob: inek-1
+        chance: 35%
+      mob2:
+        mob: inek-2
+        chance: 35%
+  mob: SHEEP
+    drops1:
+      mob1:
+        mob: koyun-1
+        chance: 35%
+      mob2:
+        mob: koyun-2
+        chance: 35%
+
+itemPrices:
+  # priceProvider determines where the plugin fetches item prices from.
+  # Supported providers:
+  #   - CUSTOM: Uses the prices defined below.
+  #   - SHOPGUIPLUS: Fetches prices from the ShopGUIPlus plugin.
+  #   - ECONOMYSHOPGUI: Fetches prices from the EconomyShopGUI plugin.
+  #   - EXCELLENTSHOP: Fetches prices from the ExcellentShop plugin.
+  #   - NasCraft: Fetches prices from the NasCraft plugin.
+  priceProvider: NasCraft
+
+  # Below prices are only used if the priceProvider is CUSTOM.
+  # The format is:
+  # ITEM_NAME: price
+  # Note: ITEM_NAME must be a valid Bukkit/Spigot material.
+  ROTTEN_FLESH: 0.4
+  BONE: 0.2
+  STRING: 1.2
+  ARROW: 0.3
+  DIAMOND: 2

@@ -1,0 +1,15 @@
+
+
+yemler:
+ inek-yem-1:
+   Material: WHEAT  #item id
+   Değer: 1         # değer kısmı 1 tane buğdayın kaç yem edeceği hesaplancak. bazı ürünler 3 değer ise 3 yem gibi yani kolay hesaplanması için.
+ inek-yem-2:
+   Material: HAY_BLOCK  #Saman balyası
+   Değer: 5         # inek örnek 10 yem ile doyuyosa 2 saman balyasıda 10 değere sahip otomatik doyuracaktır. bu şekilde karşılanmalı.
+ inek-yem-3:
+   Material: MELON  #bu şekilde sınırsız yem türü ekleyelim inekler saman ot çim fln gibi bir çok besin türü eklenebilir. önemli olan değeri.
+   Değer: 1   
+ inek-yem-4:
+   Material: MELON_BLOCK  #item id
+   Değer: 1   
